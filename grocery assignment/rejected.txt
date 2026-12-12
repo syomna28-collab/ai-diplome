@@ -1,0 +1,9 @@
+Hana Kamal;0101234567;hana@example.com
+Reasons: Invalid phone number length,
+
+Karim Said;01187654321;karimexample.com
+Reasons: Invalid email address, 
+
+Salma Amin;01598765432;salma@example.net
+Reasons: Invalid email end , 
+
